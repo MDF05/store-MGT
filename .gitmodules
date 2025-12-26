@@ -1,7 +1,7 @@
 [submodule "backend-storeMGT"]
-	path = include/foo
+	path = backend
 	url = https://github.com/MDF05/backend-storeMGT.git
 
-[submodule "fronted-storeMGT"]
-	path = include/bar
+[submodule "frontend-storeMGT"]
+	path = frontend
 	url = https://github.com/MDF05/frontend-storeMGT.git
